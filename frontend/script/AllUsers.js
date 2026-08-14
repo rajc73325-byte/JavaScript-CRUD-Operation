@@ -4,7 +4,7 @@ const usersContainer = document.querySelector("#users-container");
 console.log(usersContainer);
 async function getAllUsers() {
   try {
-    let resp = await fetch("https://javascript-crud-operation.onrender.com");
+    let resp = await fetch("https://javascript-crud-operation.onrender.com/users");
     let data = await resp.json();
     // console.log(data);
     displayUsers(data);
@@ -37,7 +37,7 @@ function displayUsers(users) {
 
 async function deleteUser(id) {
   console.log("Delete this user ", id);
-  fetch(`https://javascript-crud-operation.onrender.com/${id}`, {
+  fetch(`https://javascript-crud-operation.onrender.com/users/${id}`, {
     method: "DELETE",
   });
   alert("User Deleted");

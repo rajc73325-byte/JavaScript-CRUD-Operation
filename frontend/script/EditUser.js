@@ -8,7 +8,7 @@ let id = params.get("id");
 
 async function getEditUser() {
   let resp = await fetch(
-    `https://javascript-crud-operation.onrender.com/${id}`,
+    `https://javascript-crud-operation.onrender.com/users/${id}`,
   );
   let data = await resp.json();
   console.log(data);
@@ -27,7 +27,7 @@ editForm.addEventListener("submit", async (e) => {
     email: emailInput.value.toLowerCase(),
     password: passwordInput.value,
   };
-  await fetch(`https://javascript-crud-operation.onrender.com/${id}`, {
+  await fetch(`https://javascript-crud-operation.onrender.com/users/${id}`, {
     method: "PUT",
     body: JSON.stringify(updateData),
     headers: {

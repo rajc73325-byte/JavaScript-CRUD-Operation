@@ -15,7 +15,7 @@ registerForm.addEventListener("submit", async (e) => {
   console.log(newUser);
 
   //! SEND NEWUSER TO DATABASE
-  await fetch("https://javascript-crud-operation.onrender.com", {
+  await fetch("https://javascript-crud-operation.onrender.com/users", {
     method: "POST",
     body: JSON.stringify(newUser),
     headers: {
