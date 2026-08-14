@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "fullname": "Raj Chauhan",
+      "email": "raj123@gmail.com",
+      "password": "1234567890",
+      "id": 3
+    },
+    {
+      "fullname": "xyz",
+      "email": "xyz@gmail.com",
+      "password": "12344444444",
+      "id": 4
+    }
+  ]
+}
